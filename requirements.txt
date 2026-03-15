@@ -1,0 +1,12 @@
+streamlit
+groq
+python-dotenv
+pandas
+numpy
+matplotlib
+plotly
+seaborn
+scikit-learn
+scipy
+pillow
+tabulate
